@@ -1,0 +1,3 @@
+Business Analysis:
+Customer segmentation using K-Means clustering reveals four distinct groups based on income and spending behavior...
+(Shortened here; full text in chat message)
